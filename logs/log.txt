@@ -1,0 +1,523 @@
+Tic-tac-toe Game (Version: 0.4.<25022821> by baluong.87)
+------------------------------------------------
+[INFO] - [2026-05-21 21:05:02] Logger initialized!
+[INFO] - [2026-05-21 21:05:02] SDL mode initialized!
+[INFO] - [2026-05-21 21:05:02] Engine initializing . . .
+[INFO] - [2026-05-21 21:05:02] Engine initialized!
+[INFO] - [2026-05-21 21:05:02] [Engine] Starting game . . .
+[INFO] - [2026-05-21 21:07:38] Board initialized!
+[INFO] - [2026-05-21 21:07:38] [Engine] Game started!
+[INFO] - [2026-05-21 21:07:38] [Engine] Playing game . . .
+[INFO] - [2026-05-21 21:09:22] [Engine] Game done!
+[INFO] - [2026-05-21 21:09:22] [Engine] Ending game . . .
+[INFO] - [2026-05-21 21:09:27] [Engine] Game ended!
+[INFO] - [2026-05-21 21:09:27] Engine closing . . .
+[INFO] - [2026-05-21 21:09:27] Engine closed!
+[INFO] - [2026-05-21 21:09:27] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:53:56][INFO] Logging to file 'log.txt'
+[15:53:56][INFO] Logger initialized!
+[15:53:56][INFO] Terminal mode initialized!
+[15:53:56][INFO] Engine initializing . . .
+[15:53:56][INFO] Engine initialized!
+[15:53:56][INFO] [Engine] Starting game . . .
+[15:53:56][INFO] Board initialized!
+[15:53:56][INFO] [Engine] Game started!
+[15:53:56][INFO] [Engine] Playing game . . .
+[15:53:57][WARN] Quit signal received. Cleaning up...
+[15:53:57][INFO] Engine closing . . .
+[15:53:57][INFO] Engine closed!
+[15:53:57][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:54:05][INFO] Logging to file 'log.txt'
+[15:54:05][INFO] Logger initialized!
+[15:54:05][INFO] Terminal mode initialized!
+[15:54:05][INFO] Engine initializing . . .
+[15:54:05][ERROR] failed to open input file, using console.
+[15:54:05][INFO] Engine initialized!
+[15:54:05][INFO] [Engine] Starting game . . .
+[15:54:05][WARN] Quit signal received. Cleaning up...
+[15:54:05][INFO] Engine closing . . .
+[15:54:05][INFO] Engine closed!
+[15:54:05][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:54:22][INFO] Logging to file 'log.txt'
+[15:54:22][INFO] Logger initialized!
+[15:54:22][INFO] Terminal mode initialized!
+[15:54:22][INFO] Engine initializing . . .
+[15:54:22][INFO] Engine initialized!
+[15:54:22][INFO] [Engine] Starting game . . .
+[15:54:22][WARN] Quit signal received. Cleaning up...
+[15:54:22][INFO] Engine closing . . .
+[15:54:22][INFO] Engine closed!
+[15:54:22][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:55:03][INFO] Logging to file 'log.txt'
+[15:55:03][INFO] Logger initialized!
+[15:55:03][DEBUG] RunConfig {
+  interactive:  false
+  judge_mode:   true
+  input_file:   ""
+  to_file:      true
+  log_file:     "log.txt"
+  verbose_flag: true
+  gui_flag:     false
+  is_help:      false
+}
+[15:55:03][INFO] Terminal mode initialized!
+[15:55:03][INFO] Engine initializing . . .
+[15:55:03][INFO] Engine initialized!
+[15:55:03][INFO] [Engine] Starting game . . .
+[15:55:03][DEBUG] user input 'size' = 3
+[15:55:03][WARN] Quit signal received. Cleaning up...
+[15:55:03][INFO] Engine closing . . .
+[15:55:03][INFO] Engine closed!
+[15:55:03][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:55:11][INFO] Logging to file 'log.txt'
+[15:55:11][INFO] Logger initialized!
+[15:55:11][INFO] Terminal mode initialized!
+[15:55:11][INFO] Engine initializing . . .
+[15:55:11][INFO] redirected cin to: test_input.txt
+[15:55:11][INFO] Engine initialized!
+[15:55:11][INFO] [Engine] Starting game . . .
+[15:55:11][INFO] Board initialized!
+[15:55:11][INFO] [Engine] Game started!
+[15:55:11][INFO] [Engine] Playing game . . .
+[15:55:11][WARN] Quit signal received. Cleaning up...
+[15:55:11][INFO] Engine closing . . .
+[15:55:11][INFO] fallback using 'std::cin' input stream.
+[15:55:11][INFO] Engine closed!
+[15:55:11][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:55:43][INFO] Logging to file 'log.txt'
+[15:55:43][INFO] Logger initialized!
+[15:55:43][INFO] Terminal mode initialized!
+[15:55:43][INFO] Engine initializing . . .
+[15:55:43][INFO] redirected cin to: test_input.txt
+[15:55:43][INFO] Engine initialized!
+[15:55:43][INFO] [Engine] Starting game . . .
+[15:55:43][INFO] Board initialized!
+[15:55:43][INFO] [Engine] Game started!
+[15:55:43][INFO] [Engine] Playing game . . .
+[15:55:43][WARN] Quit signal received. Cleaning up...
+[15:55:43][INFO] Engine closing . . .
+[15:55:43][INFO] fallback using 'std::cin' input stream.
+[15:55:43][INFO] Engine closed!
+[15:55:43][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:56:57][INFO] Logging to file 'log.txt'
+[15:56:57][INFO] Logger initialized!
+[15:56:57][INFO] Terminal mode initialized!
+[15:56:57][INFO] Engine initializing . . .
+[15:56:57][INFO] redirected cin to: test_input.txt
+[15:56:57][INFO] Engine initialized!
+[15:56:57][INFO] [Engine] Starting game . . .
+[15:56:57][INFO] Board initialized!
+[15:56:57][INFO] [Engine] Game started!
+[15:56:57][INFO] [Engine] Playing game . . .
+[15:56:57][WARN] Quit signal received. Cleaning up...
+[15:56:57][INFO] Engine closing . . .
+[15:56:57][INFO] fallback using 'std::cin' input stream.
+[15:56:57][INFO] Engine closed!
+[15:56:57][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[15:57:33][INFO] Logging to file 'log.txt'
+[15:57:33][INFO] Logger initialized!
+[15:57:33][INFO] Terminal mode initialized!
+[15:57:33][INFO] Engine initializing . . .
+[15:57:33][INFO] redirected cin to: test_judge.txt
+[15:57:33][INFO] Engine initialized!
+[15:57:33][INFO] [Engine] Starting game . . .
+[15:57:33][INFO] Board initialized!
+[15:57:33][INFO] [Engine] Game started!
+[15:57:33][INFO] [Engine] Playing game . . .
+[15:57:33][WARN] Quit signal received. Cleaning up...
+[15:57:33][INFO] Engine closing . . .
+[15:57:33][INFO] fallback using 'std::cin' input stream.
+[15:57:33][INFO] Engine closed!
+[15:57:33][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:01:26][INFO] Logging to file 'log.txt'
+[16:01:26][INFO] Logger initialized!
+[16:01:26][INFO] Terminal mode initialized!
+[16:01:26][INFO] Engine initializing . . .
+[16:01:26][INFO] redirected cin to: test_judge.txt
+[16:01:26][INFO] Engine initialized!
+[16:01:26][INFO] [Engine] Starting game . . .
+[16:01:26][INFO] Board initialized!
+[16:01:26][INFO] [Engine] Game started!
+[16:01:26][INFO] [Engine] Playing game . . .
+[16:01:26][WARN] Quit signal received. Cleaning up...
+[16:01:26][INFO] Engine closing . . .
+[16:01:26][INFO] fallback using 'std::cin' input stream.
+[16:01:26][INFO] Engine closed!
+[16:01:26][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:02:43][INFO] Logging to file 'log.txt'
+[16:02:43][INFO] Logger initialized!
+[16:02:43][INFO] Terminal mode initialized!
+[16:02:43][INFO] Engine initializing . . .
+[16:02:43][INFO] redirected cin to: test_judge.txt
+[16:02:43][INFO] Engine initialized!
+[16:02:43][INFO] [Engine] Starting game . . .
+[16:02:43][INFO] Board initialized!
+[16:02:43][INFO] [Engine] Game started!
+[16:02:43][INFO] [Engine] Playing game . . .
+[16:02:43][WARN] Quit signal received. Cleaning up...
+[16:02:43][INFO] Engine closing . . .
+[16:02:43][INFO] fallback using 'std::cin' input stream.
+[16:02:43][INFO] Engine closed!
+[16:02:43][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:02:57][INFO] Logging to file 'log.txt'
+[16:02:57][INFO] Logger initialized!
+[16:02:57][INFO] Terminal mode initialized!
+[16:02:57][INFO] Engine initializing . . .
+[16:02:57][INFO] redirected cin to: test_judge.txt
+[16:02:57][INFO] Engine initialized!
+[16:02:57][INFO] [Engine] Starting game . . .
+[16:02:57][INFO] Board initialized!
+[16:02:57][INFO] [Engine] Game started!
+[16:02:57][INFO] [Engine] Playing game . . .
+[16:02:57][INFO] [Engine] Game done!
+[16:02:57][INFO] [Engine] Ending game . . .
+[16:02:57][INFO] [Engine] Game ended!
+[16:02:57][INFO] Engine closing . . .
+[16:02:57][INFO] fallback using 'std::cin' input stream.
+[16:02:57][INFO] Engine closed!
+[16:02:57][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:03:04][INFO] Logging to file 'log.txt'
+[16:03:04][INFO] Logger initialized!
+[16:03:04][INFO] Terminal mode initialized!
+[16:03:04][INFO] Engine initializing . . .
+[16:03:04][INFO] redirected cin to: test_judge.txt
+[16:03:04][INFO] Engine initialized!
+[16:03:04][INFO] [Engine] Starting game . . .
+[16:03:04][INFO] Board initialized!
+[16:03:04][INFO] [Engine] Game started!
+[16:03:04][INFO] [Engine] Playing game . . .
+[16:03:04][INFO] [Engine] Game done!
+[16:03:04][INFO] [Engine] Ending game . . .
+[16:03:04][INFO] [Engine] Game ended!
+[16:03:04][INFO] Engine closing . . .
+[16:03:04][INFO] fallback using 'std::cin' input stream.
+[16:03:04][INFO] Engine closed!
+[16:03:04][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:03:09][INFO] Logging to file 'log.txt'
+[16:03:09][INFO] Logger initialized!
+[16:03:09][INFO] Terminal mode initialized!
+[16:03:09][INFO] Engine initializing . . .
+[16:03:09][INFO] redirected cin to: test_judge.txt
+[16:03:09][INFO] Engine initialized!
+[16:03:09][INFO] [Engine] Starting game . . .
+[16:03:09][INFO] Board initialized!
+[16:03:09][INFO] [Engine] Game started!
+[16:03:09][INFO] [Engine] Playing game . . .
+[16:03:09][INFO] [Engine] Game done!
+[16:03:09][INFO] [Engine] Ending game . . .
+[16:03:09][INFO] [Engine] Game ended!
+[16:03:09][INFO] Engine closing . . .
+[16:03:09][INFO] fallback using 'std::cin' input stream.
+[16:03:09][INFO] Engine closed!
+[16:03:09][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:03:45][INFO] Logging to file 'log.txt'
+[16:03:45][INFO] Logger initialized!
+[16:03:45][INFO] Terminal mode initialized!
+[16:03:45][INFO] Engine initializing . . .
+[16:03:45][INFO] redirected cin to: test_judge.txt
+[16:03:45][INFO] Engine initialized!
+[16:03:45][INFO] [Engine] Starting game . . .
+[16:03:45][INFO] Board initialized!
+[16:03:45][INFO] [Engine] Game started!
+[16:03:45][INFO] [Engine] Playing game . . .
+[16:03:45][WARN] Quit signal received. Cleaning up...
+[16:03:45][INFO] Engine closing . . .
+[16:03:45][INFO] fallback using 'std::cin' input stream.
+[16:03:45][INFO] Engine closed!
+[16:03:45][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:04:20][INFO] Logging to file 'log.txt'
+[16:04:20][INFO] Logger initialized!
+[16:04:20][INFO] Terminal mode initialized!
+[16:04:20][INFO] Engine initializing . . .
+[16:04:20][INFO] redirected cin to: test_judge.txt
+[16:04:20][INFO] Engine initialized!
+[16:04:20][INFO] [Engine] Starting game . . .
+[16:04:20][INFO] Board initialized!
+[16:04:20][INFO] [Engine] Game started!
+[16:04:20][INFO] [Engine] Playing game . . .
+[16:04:20][WARN] Quit signal received. Cleaning up...
+[16:04:20][INFO] Engine closing . . .
+[16:04:20][INFO] fallback using 'std::cin' input stream.
+[16:04:20][INFO] Engine closed!
+[16:04:20][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:04:58][INFO] Logging to file 'log.txt'
+[16:04:58][INFO] Logger initialized!
+[16:04:58][INFO] Terminal mode initialized!
+[16:04:58][INFO] Engine initializing . . .
+[16:04:58][INFO] redirected cin to: test_judge.txt
+[16:04:58][INFO] Engine initialized!
+[16:04:58][INFO] [Engine] Starting game . . .
+[16:04:58][INFO] Board initialized!
+[16:04:58][INFO] [Engine] Game started!
+[16:04:58][INFO] [Engine] Playing game . . .
+[16:04:58][INFO] [Engine] Game done!
+[16:04:58][INFO] [Engine] Ending game . . .
+[16:04:58][INFO] [Engine] Game ended!
+[16:04:58][INFO] Engine closing . . .
+[16:04:58][INFO] fallback using 'std::cin' input stream.
+[16:04:58][INFO] Engine closed!
+[16:04:58][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:05:04][INFO] Logging to file 'log.txt'
+[16:05:04][INFO] Logger initialized!
+[16:05:04][INFO] Terminal mode initialized!
+[16:05:04][INFO] Engine initializing . . .
+[16:05:04][INFO] redirected cin to: test_judge.txt
+[16:05:04][INFO] Engine initialized!
+[16:05:04][INFO] [Engine] Starting game . . .
+[16:05:04][INFO] Board initialized!
+[16:05:04][INFO] [Engine] Game started!
+[16:05:04][INFO] [Engine] Playing game . . .
+[16:05:04][INFO] [Engine] Game done!
+[16:05:04][INFO] [Engine] Ending game . . .
+[16:05:04][INFO] [Engine] Game ended!
+[16:05:04][INFO] Engine closing . . .
+[16:05:04][INFO] fallback using 'std::cin' input stream.
+[16:05:04][INFO] Engine closed!
+[16:05:04][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:05:12][INFO] Logging to file 'log.txt'
+[16:05:12][INFO] Logger initialized!
+[16:05:12][INFO] Terminal mode initialized!
+[16:05:12][INFO] Engine initializing . . .
+[16:05:12][INFO] redirected cin to: test_judge.txt
+[16:05:12][INFO] Engine initialized!
+[16:05:12][INFO] [Engine] Starting game . . .
+[16:05:12][INFO] Board initialized!
+[16:05:12][INFO] [Engine] Game started!
+[16:05:12][INFO] [Engine] Playing game . . .
+[16:05:12][INFO] [Engine] Game done!
+[16:05:12][INFO] [Engine] Ending game . . .
+[16:05:12][INFO] [Engine] Game ended!
+[16:05:12][INFO] Engine closing . . .
+[16:05:12][INFO] fallback using 'std::cin' input stream.
+[16:05:12][INFO] Engine closed!
+[16:05:12][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:05:25][INFO] Logging to file 'log.txt'
+[16:05:25][INFO] Logger initialized!
+[16:05:25][INFO] Terminal mode initialized!
+[16:05:25][INFO] Engine initializing . . .
+[16:05:25][INFO] redirected cin to: test_judge.txt
+[16:05:25][INFO] Engine initialized!
+[16:05:25][INFO] [Engine] Starting game . . .
+[16:05:25][INFO] Board initialized!
+[16:05:25][INFO] [Engine] Game started!
+[16:05:25][INFO] [Engine] Playing game . . .
+[16:05:25][INFO] [Engine] Game done!
+[16:05:25][INFO] [Engine] Ending game . . .
+[16:05:25][INFO] [Engine] Game ended!
+[16:05:25][INFO] Engine closing . . .
+[16:05:25][INFO] fallback using 'std::cin' input stream.
+[16:05:25][INFO] Engine closed!
+[16:05:25][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:05:25][INFO] Logging to file 'log.txt'
+[16:05:25][INFO] Logger initialized!
+[16:05:25][INFO] Terminal mode initialized!
+[16:05:25][INFO] Engine initializing . . .
+[16:05:25][INFO] redirected cin to: test_judge.txt
+[16:05:25][INFO] Engine initialized!
+[16:05:25][INFO] [Engine] Starting game . . .
+[16:05:25][INFO] Board initialized!
+[16:05:25][INFO] [Engine] Game started!
+[16:05:25][INFO] [Engine] Playing game . . .
+[16:05:25][WARN] Quit signal received. Cleaning up...
+[16:05:25][INFO] Engine closing . . .
+[16:05:25][INFO] fallback using 'std::cin' input stream.
+[16:05:25][INFO] Engine closed!
+[16:05:25][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:05:25][INFO] Logging to file 'log.txt'
+[16:05:25][INFO] Logger initialized!
+[16:05:25][INFO] Terminal mode initialized!
+[16:05:25][INFO] Engine initializing . . .
+[16:05:25][INFO] redirected cin to: test_judge.txt
+[16:05:25][INFO] Engine initialized!
+[16:05:25][INFO] [Engine] Starting game . . .
+[16:05:25][INFO] Board initialized!
+[16:05:25][INFO] [Engine] Game started!
+[16:05:25][INFO] [Engine] Playing game . . .
+[16:05:25][INFO] [Engine] Game done!
+[16:05:25][INFO] [Engine] Ending game . . .
+[16:05:25][INFO] [Engine] Game ended!
+[16:05:25][INFO] Engine closing . . .
+[16:05:25][INFO] fallback using 'std::cin' input stream.
+[16:05:25][INFO] Engine closed!
+[16:05:25][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:05:25][INFO] Logging to file 'log.txt'
+[16:05:25][INFO] Logger initialized!
+[16:05:25][INFO] Terminal mode initialized!
+[16:05:25][INFO] Engine initializing . . .
+[16:05:25][INFO] redirected cin to: test_judge.txt
+[16:05:25][INFO] Engine initialized!
+[16:05:25][INFO] [Engine] Starting game . . .
+[16:05:25][INFO] Board initialized!
+[16:05:25][INFO] [Engine] Game started!
+[16:05:25][INFO] [Engine] Playing game . . .
+[16:05:25][WARN] Quit signal received. Cleaning up...
+[16:05:25][INFO] Engine closing . . .
+[16:05:25][INFO] fallback using 'std::cin' input stream.
+[16:05:25][INFO] Engine closed!
+[16:05:25][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:05:46][INFO] Logging to file 'log.txt'
+[16:05:46][INFO] Logger initialized!
+[16:05:46][INFO] Terminal mode initialized!
+[16:05:46][INFO] Engine initializing . . .
+[16:05:46][INFO] redirected cin to: test_judge.txt
+[16:05:46][INFO] Engine initialized!
+[16:05:46][INFO] [Engine] Starting game . . .
+[16:05:46][INFO] Board initialized!
+[16:05:46][INFO] [Engine] Game started!
+[16:05:46][INFO] [Engine] Playing game . . .
+[16:05:46][INFO] [Engine] Game done!
+[16:05:46][INFO] [Engine] Ending game . . .
+[16:05:46][INFO] [Engine] Game ended!
+[16:05:46][INFO] Engine closing . . .
+[16:05:46][INFO] fallback using 'std::cin' input stream.
+[16:05:46][INFO] Engine closed!
+[16:05:46][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:09:12][INFO] Logging to file 'log.txt'
+[16:09:12][INFO] Logger initialized!
+[16:09:12][INFO] Terminal mode initialized!
+[16:09:12][INFO] Engine initializing . . .
+[16:09:12][INFO] redirected cin to: test_judge.txt
+[16:09:12][INFO] Engine initialized!
+[16:09:12][INFO] [Engine] Starting game . . .
+[16:09:12][INFO] Board initialized!
+[16:09:12][INFO] [Engine] Game started!
+[16:09:12][INFO] [Engine] Playing game . . .
+[16:09:12][INFO] [Engine] Game done!
+[16:09:12][INFO] [Engine] Ending game . . .
+[16:09:12][INFO] [Engine] Game ended!
+[16:09:12][INFO] Engine closing . . .
+[16:09:12][INFO] fallback using 'std::cin' input stream.
+[16:09:12][INFO] Engine closed!
+[16:09:12][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:09:12][INFO] Logging to file 'log.txt'
+[16:09:12][INFO] Logger initialized!
+[16:09:12][INFO] Terminal mode initialized!
+[16:09:12][INFO] Engine initializing . . .
+[16:09:12][INFO] redirected cin to: test_judge.txt
+[16:09:12][INFO] Engine initialized!
+[16:09:12][INFO] [Engine] Starting game . . .
+[16:09:12][INFO] Board initialized!
+[16:09:12][INFO] [Engine] Game started!
+[16:09:12][INFO] [Engine] Playing game . . .
+[16:09:12][INFO] [Engine] Game done!
+[16:09:12][INFO] [Engine] Ending game . . .
+[16:09:12][INFO] [Engine] Game ended!
+[16:09:12][INFO] Engine closing . . .
+[16:09:12][INFO] fallback using 'std::cin' input stream.
+[16:09:12][INFO] Engine closed!
+[16:09:12][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:09:12][INFO] Logging to file 'log.txt'
+[16:09:12][INFO] Logger initialized!
+[16:09:12][INFO] Terminal mode initialized!
+[16:09:12][INFO] Engine initializing . . .
+[16:09:12][INFO] redirected cin to: test_judge.txt
+[16:09:12][INFO] Engine initialized!
+[16:09:12][INFO] [Engine] Starting game . . .
+[16:09:12][INFO] Board initialized!
+[16:09:12][INFO] [Engine] Game started!
+[16:09:12][INFO] [Engine] Playing game . . .
+[16:09:12][INFO] [Engine] Game done!
+[16:09:12][INFO] [Engine] Ending game . . .
+[16:09:12][INFO] [Engine] Game ended!
+[16:09:12][INFO] Engine closing . . .
+[16:09:12][INFO] fallback using 'std::cin' input stream.
+[16:09:12][INFO] Engine closed!
+[16:09:12][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:20:48][INFO] Logging to file 'log.txt'
+[16:20:48][INFO] Logger initialized!
+[16:20:48][INFO] Terminal mode initialized!
+[16:20:48][INFO] Engine initializing . . .
+[16:20:48][INFO] redirected cin to: test_judge.txt
+[16:20:48][INFO] Engine initialized!
+[16:20:48][INFO] [Engine] Starting game . . .
+[16:20:48][INFO] Board initialized!
+[16:20:48][INFO] [Engine] Game started!
+[16:20:48][INFO] [Engine] Playing game . . .
+[16:20:48][INFO] [Engine] Game done!
+[16:20:48][INFO] [Engine] Ending game . . .
+[16:20:48][INFO] [Engine] Game ended!
+[16:20:48][INFO] Engine closing . . .
+[16:20:48][INFO] fallback using 'std::cin' input stream.
+[16:20:48][INFO] Engine closed!
+[16:20:48][INFO] Logger closing . . .

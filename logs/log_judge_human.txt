@@ -1,0 +1,22 @@
+Tic-tac-toe Game (Version: 0.4.<25022821> by baluong.87)
+------------------------------------------------
+[INFO] - [2026-05-20 16:17:59] Logger initialized!
+[DEBUG] - [2026-05-20 16:17:59] RunConfig {
+  interactive:  false
+  judge_mode:   true
+  input_file:   "..\test_input.txt"
+  to_file:      true
+  log_file:     "log.txt"
+  verbose_flag: true
+  gui_flag:     false
+  is_help:      false
+}
+[INFO] - [2026-05-20 16:17:59] Terminal mode initialized!
+[INFO] - [2026-05-20 16:17:59] Engine initializing . . .
+[ERROR] - [2026-05-20 16:17:59] failed to open input file, using console.
+[INFO] - [2026-05-20 16:17:59] Engine initialized!
+[INFO] - [2026-05-20 16:17:59] [Engine] Starting game . . .
+[WARN] - [2026-05-20 16:17:59] Quit signal received. Cleaning up...
+[INFO] - [2026-05-20 16:17:59] Engine closing . . .
+[INFO] - [2026-05-20 16:17:59] Engine closed!
+[INFO] - [2026-05-20 16:17:59] Logger closing . . .

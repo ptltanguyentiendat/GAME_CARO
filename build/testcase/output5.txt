@@ -1,0 +1,1 @@
+Winner: 1, isBot: 0, turns: 10

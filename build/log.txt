@@ -1,0 +1,31 @@
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[16:45:54][INFO] Logging to file 'log.txt'
+[16:45:54][INFO] Logger initialized!
+[16:45:54][INFO] SDL mode initialized!
+[16:45:54][INFO] Engine initializing . . .
+[16:45:55][INFO] Engine initialized!
+[16:45:55][INFO] [Engine] Starting game . . .
+[16:45:57][WARN] Quit signal received. Cleaning up...
+[16:45:57][INFO] Engine closing . . .
+[16:45:58][INFO] Engine closed!
+[16:45:58][INFO] Logger closing . . .
+==========================================
+Tic-tac-toe Game v0.4.<25022821>
+==========================================
+[18:23:01][INFO] Logging to file 'log.txt'
+[18:23:01][INFO] Logger initialized!
+[18:23:01][INFO] SDL mode initialized!
+[18:23:01][INFO] Engine initializing . . .
+[18:23:02][INFO] Engine initialized!
+[18:23:02][INFO] [Engine] Starting game . . .
+[18:23:12][INFO] Board initialized!
+[18:23:12][INFO] [Engine] Game started!
+[18:23:12][INFO] [Engine] Playing game . . .
+[18:23:29][INFO] [Engine] Game done!
+[18:23:29][INFO] [Engine] Ending game . . .
+[18:23:33][INFO] [Engine] Game ended!
+[18:23:33][INFO] Engine closing . . .
+[18:23:33][INFO] Engine closed!
+[18:23:33][INFO] Logger closing . . .

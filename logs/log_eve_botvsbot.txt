@@ -1,0 +1,62 @@
+Tic-tac-toe Game (Version: 0.4.<25022821> by baluong.87)
+------------------------------------------------
+[INFO] - [2026-05-20 16:20:07] Logger initialized!
+[DEBUG] - [2026-05-20 16:20:07] RunConfig {
+  interactive:  false
+  judge_mode:   true
+  input_file:   "..\test_input.txt"
+  to_file:      true
+  log_file:     "log.txt"
+  verbose_flag: true
+  gui_flag:     false
+  is_help:      false
+}
+[INFO] - [2026-05-20 16:20:07] Terminal mode initialized!
+[INFO] - [2026-05-20 16:20:07] Engine initializing . . .
+[INFO] - [2026-05-20 16:20:07] redirected cin to: ..\test_input.txt
+[INFO] - [2026-05-20 16:20:07] Engine initialized!
+[INFO] - [2026-05-20 16:20:07] [Engine] Starting game . . .
+[DEBUG] - [2026-05-20 16:20:07] user input 'size' = 3
+[DEBUG] - [2026-05-20 16:20:07] user input 'goal' = 3
+[DEBUG] - [2026-05-20 16:20:07] user input 'game mode' = EVE
+[DEBUG] - [2026-05-20 16:20:07] user input 'bot level[0]' = EASY
+[DEBUG] - [2026-05-20 16:20:07] user input 'bot level[1]' = EASY
+[INFO] - [2026-05-20 16:20:07] Board initialized!
+[INFO] - [2026-05-20 16:20:07] [Engine] Game started!
+[INFO] - [2026-05-20 16:20:07] [Engine] Playing game . . .
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#0->getMove()()] = 1.49e-05s
+[DEBUG] - [2026-05-20 16:20:07] player 1 make move to (0, 2)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#1->getMove()()] = 6.9e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 2 make move to (1, 0)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#0->getMove()()] = 3e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 1 make move to (2, 1)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#1->getMove()()] = 1.8e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 2 make move to (1, 2)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#0->getMove()()] = 1.8e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 1 make move to (2, 0)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#1->getMove()()] = 2.3e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 2 make move to (2, 2)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#0->getMove()()] = 2.6e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 1 make move to (0, 1)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#1->getMove()()] = 1.9e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 2 make move to (0, 0)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[DEBUG] - [2026-05-20 16:20:07] execution time of [bot#0->getMove()()] = 1.4e-06s
+[DEBUG] - [2026-05-20 16:20:07] player 1 make move to (1, 1)
+[DEBUG] - [2026-05-20 16:20:07] [Engine] turn done!
+[INFO] - [2026-05-20 16:20:07] [Engine] Game done!
+[INFO] - [2026-05-20 16:20:07] [Engine] Ending game . . .
+[DEBUG] - [2026-05-20 16:20:07] after 9 turns
+[DEBUG] - [2026-05-20 16:20:07] game end with result: player 1 (bot) win!
+[INFO] - [2026-05-20 16:20:07] [Engine] Game ended!
+[INFO] - [2026-05-20 16:20:07] Engine closing . . .
+[INFO] - [2026-05-20 16:20:07] fallback using 'std::cin' input stream.
+[INFO] - [2026-05-20 16:20:07] Engine closed!
+[INFO] - [2026-05-20 16:20:07] Logger closing . . .

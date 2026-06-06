@@ -1,0 +1,3 @@
+D:/PROJECT/CARO/project-lv2_TaNguyenTienDat_25022821/test/CMakeFiles/game.dir
+D:/PROJECT/CARO/project-lv2_TaNguyenTienDat_25022821/test/CMakeFiles/edit_cache.dir
+D:/PROJECT/CARO/project-lv2_TaNguyenTienDat_25022821/test/CMakeFiles/rebuild_cache.dir
